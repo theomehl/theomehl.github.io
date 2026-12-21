@@ -15,10 +15,16 @@
   {
     "title": "Thinking, Fast and Slow",
     "author": "Daniel Kahneman",
-    "status": "Reading"
+    "status": "Paused"
   },
   {
     "title": "The Name of the Wind",
+    "author": "Patrick Rothfuss",
+    "status": "Read",
+    "completionDate": "2026-11" 
+  }
+  {
+    "title": "The Wise Man's Fear",
     "author": "Patrick Rothfuss",
     "status": "Reading"
   }
