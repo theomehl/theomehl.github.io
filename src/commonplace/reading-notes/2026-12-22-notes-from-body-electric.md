@@ -84,22 +84,22 @@ pg. 169-170
 > When we're fatigued, overloaded, or stressed, we lose access to clear, thoughtful decision-making. Instead, our brains slip into autopilot, relying on ingrained routines and habits. 
 > 
 > . . .
->
+> 
 > Stress actively rewires how we decide in real time.
->
+> 
 > . . .
->
+> 
 > Do complex, brain-intensive tasks early, and let routines carry us later. 
 
 pg. 170
 
-> At the end of a long day, give your brain a real break...Familiar, low-stakes activities—walking your usual loop, baking that go-to recipie, playing a game you already know—are exactly what it needs. 
+> At the end of a long day, give your brain a real break...Familiar, low-stakes activities—walking your usual loop, baking that go-to recipe, playing a game you already know—are exactly what it needs. 
 
 pg. 176
 
 > Here's how to use a schema: 
 > 
-> **Define your goal.** Let's say you want to learn about Bitcoin. Be specific: Do you want a beginner's graps of cryptocurrencies or a deep dive into its environmental impact? 
+> **Define your goal.** Let's say you want to learn about Bitcoin. Be specific: Do you want a beginner's grasp of cryptocurrencies or a deep dive into its environmental impact? 
 > 
 > **Make a plan.** pick one or two trusted sources (a podcast, a long form article, a documentary). 
 > 
@@ -109,7 +109,7 @@ pg. 176
 > 
 > More input doesn't equal more understanding. 
 > 
-> A schema helps you controll the fire hose—and turn information into actual knowledge. 
+> A schema helps you control the fire hose—and turn information into actual knowledge. 
 
 pg. 178
 
@@ -117,7 +117,7 @@ pg. 178
 
 pg. 179
 
-> When you try to absorb content from two or three screens simultaniously, you retain less from each one. Think about answering emails while listening to a zoom presentation—you're not really doing either task well. 
+> When you try to absorb content from two or three screens simultaneously, you retain less from each one. Think about answering emails while listening to a zoom presentation—you're not really doing either task well. 
 
 pg. 180
 
