@@ -121,4 +121,4 @@ pg. 179
 
 pg. 180
 
-> If you're required to sit through a presentation that has little relevance to your job, by all means—answer a few emails as you half listen. Just don't kid yourself: You're not truely paying attention to both.
+> If you're required to sit through a presentation that has little relevance to your job, by all means—answer a few emails as you half listen. Just don't kid yourself: You're not truly paying attention to both.
