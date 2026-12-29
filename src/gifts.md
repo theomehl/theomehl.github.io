@@ -11,7 +11,6 @@ Don't know what to get me? Here are some ideas in no particular order:
 
 - [Light wash jeans](https://ashanderie.com/collections/pants-and-jeans/products/light-wash-essential-jeans?variant=46938344358186)  - 28W 29L
 - [Mountain Classic Anorak](https://www.llbean.com/llb/shop/120880?attrValue_0=58468) - in Olive/Teal and size S
-- [Long Sleeve Serious Sweats Crew Sweatshirt](https://www.landsend.com/products/mens-long-sleeve-serious-sweats-crew-sweatshirt/id_386776) - in Gray Heather and size S {% contentTag "favorite" %}
 - [Ragg Wool crewneck](https://www.llbean.com/llb/shop/127375) - in Olive/Navy or Toasted Coconut and size S (Navy is great but I have too many blue sweaters) {% contentTag "favorite" %}
 - [Cresta Midweight 250 base layer](https://www.llbean.com/llb/shop/125983?attrValue_0=50116) - in black and size S {% contentTag "favorite" %}
 - [Down gloves](https://www.llbean.com/llb/shop/130305?attrValue_0=1) - in black and size M
@@ -92,7 +91,7 @@ Oasis
 
 - [Re:member](https://www.discogs.com/master/1412623-%C3%93lafur-Arnalds-Remember?format=CD)
 
-Sergio Mendes & Brasil 66
+Sergio Mendes &amp; Brasil 66
 
 - [Stillness](https://www.discogs.com/master/132928-Sergio-Mendes-Brasil-66-Stillness?format=CD)
 
@@ -126,17 +125,15 @@ The War on Drugs {% contentTag "favorite" %}
 
 {% details "Reading" %}
 
-- [Bookwarden Standard](https://goodmadebetter.com/collections/bookwarden/products/bookwarden-model-2?variant=47962557776127) - black strap {% contentTag "favorite" %}
 - [Bookwarden Large](https://goodmadebetter.com/collections/bookwarden/products/large-bookwarden-model-2?variant=48138803478783) - large in addition to the standard size, because standard wouldn't fit the size books Brandon Sanderson likes to write. Also black strap.
 
 {% enddetails %}
 
 {% details "Other" %}
 
-- [Unit blocks](https://www.communityplaythings.com/products/play/block-play/unit-blocks/introductory-set-unit-blocks?v=F151) if you're feeling fancy
 - [Circadian Optics Langham](https://circadianoptics.com/products/circadian-optics-langham-clinical-light-therapy-lamp) or [Langham Max](https://circadianoptics.com/products/circadian-optics-langham-clinical-light-therapy-lamp?variant=52006789316900) light therapy lamp
 - [Cuisinart Power Advantage PLUS 9-Speed Hand Mixer](https://www.amazon.com/dp/B0034A8C4O?th=1)
-- Simpson & Vail Teas {% contentTag "favorite" %}
+- Simpson &amp; Vail Teas {% contentTag "favorite" %}
   - [Morgan Blend](https://svtea.com/products/copy-of-morgan-blend-tea?variant=42989699367138)
   - [Peppermint](https://svtea.com/products/peppermint-organic)
   - [Henry David Thoreau's Herbal Tisane](https://svtea.com/products/copy-of-henry-david-thoreaus-herbal-tisane-blend?variant=42988788252898) 
