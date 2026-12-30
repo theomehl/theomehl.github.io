@@ -2,7 +2,7 @@
 layout: layouts/single-page.njk
 title: Gifts
 description: Gifts
-date: 2026-10-10
+date: 2027-10-10
 draft: false
 ---
 Don't know what to get me? Here are some ideas in no particular order:
