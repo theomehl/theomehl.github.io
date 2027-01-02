@@ -1,6 +1,6 @@
 ---
 title: On Being a Stoiki Muzhik
-description: "What is a stoiki muzhik and what makes one. "
+description: "What a stoiki muzhik is and what makes one."
 date: 2027-01-01
 draft: false
 ---
