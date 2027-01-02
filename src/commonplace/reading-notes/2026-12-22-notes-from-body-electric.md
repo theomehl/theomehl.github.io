@@ -113,7 +113,7 @@ pg. 176
 
 pg. 178
 
-> These small quiet derailments make it much harder to sing into deeper, more meaningful work. But also, they can spark another strange phenomenon: Over time, the brain actually gets used to being interrupted to the point where it starts *seeking* distractions. Picture someone who's spent the morning ping-ponging between meetings, messages, and notifications. Even if they finally carve out an hour for deep work, they'll start interrupting...themselves. "They're conditioned to be interrupted," Mark told me. "So if nothing external interrupts them, they self-interrupt."
+> These small quiet derailments make it much harder to sink into deeper, more meaningful work. But also, they can spark another strange phenomenon: Over time, the brain actually gets used to being interrupted to the point where it starts *seeking* distractions. Picture someone who's spent the morning ping-ponging between meetings, messages, and notifications. Even if they finally carve out an hour for deep work, they'll start interrupting...themselves. "They're conditioned to be interrupted," Mark told me. "So if nothing external interrupts them, they self-interrupt."
 
 pg. 179
 
